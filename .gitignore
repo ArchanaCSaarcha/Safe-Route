@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+frontend/dist/
+backend/dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Uploaded runtime files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs and local editor files
+*.log
+*.local
+.vscode/
+.idea/
+.DS_Store
+
+# Local signing secrets
+**/.jwt-secret
